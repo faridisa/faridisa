@@ -1,63 +1,80 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=23&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Farid+Saliyev;Backend+Developer;Building+software+with+C%23+and+.NET" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=190&section=header&text=Farid%20Saliyev&fontSize=48&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Backend%20Developer&descAlignY=65&descSize=18" width="100%" />
 
 <br/>
 
-**Backend Developer | Azerbaijan**
-
-*Building reliable applications and learning something new every day.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Backend+Developer;C%23+%7C+ASP.NET+Core;Building+Reliable+APIs;Always+Learning+New+Things" />
 
 <br/>
 
 <a href="https://github.com/faridisa">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-### About Me
+## About Me
 
-I'm a backend developer focused on building clean, maintainable and reliable applications.
+Hello! I'm **Farid**, a Backend Developer from Azerbaijan.
 
-- Working with **C# and ASP.NET Core**
-- Building RESTful APIs
-- Learning software architecture and database design
-- Interested in scalable backend systems
+I enjoy creating applications, designing APIs and improving my software development skills.
 
----
-
-### Tech Stack
-
-**Languages & Frameworks**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js&theme=dark" />
-</p>
-
-**Database & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlserver,docker,git,github,vscode&theme=dark" />
-</p>
+- Backend Development with C#
+- ASP.NET Core Web API
+- Database Design and Management
+- Object-Oriented Programming
+- Learning Clean Architecture
 
 ---
 
-### Selected Projects
+## Technologies & Tools
 
-| Project | Description | Technologies |
-|---|---|---|
-| UstaTap | Service marketplace platform | C#, ASP.NET Core, PostgreSQL |
-| Classroom Management | Classroom and group management | C#, SQL Server |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,postgres,git,github,docker,vscode&theme=dark" />
+
+</div>
 
 ---
 
-### GitHub Activity
+## My Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### UstaTap
+
+A service marketplace platform connecting customers with professional masters.
+
+**Technologies**
+
+C# · ASP.NET Core · PostgreSQL
+
+</td>
+<td width="50%">
+
+### Classroom Management
+
+A system for managing classrooms, groups and educational data.
+
+**Technologies**
+
+C# · SQL Server · Entity Framework Core
+
+</td>
+</tr>
+</table>
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
@@ -73,11 +90,11 @@ I'm a backend developer focused on building clean, maintainable and reliable app
 
 ---
 
-### Contribution Graph
+## Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/faridisa/faridisa/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -85,8 +102,14 @@ I'm a backend developer focused on building clean, maintainable and reliable app
 
 <div align="center">
 
-*Always learning. Always building.*
+<img src="https://komarev.com/ghpvc/?username=faridisa&style=flat-square&color=1f6feb&label=PROFILE+VIEWS" />
 
-<img src="https://komarev.com/ghpvc/?username=faridisa&style=flat-square&color=30363d&label=PROFILE+VIEWS" />
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+*Keep learning. Keep building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=100&section=footer" width="100%" />
 
 </div>
