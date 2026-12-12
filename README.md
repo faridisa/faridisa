@@ -92,10 +92,14 @@ C# · SQL Server · Entity Framework Core
 
 ## Contribution Graph
 
-## Contribution Graph
+<h2 align="center">Contribution Activity</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
 </div>
 
 **Thanks for visiting my profile!**
