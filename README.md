@@ -1,137 +1,83 @@
-Act as a senior UI/UX designer and GitHub profile README specialist.
 
-I want you to create an exceptional, premium-quality GitHub Profile README.md for my GitHub account:
 
-GitHub: https://github.com/faridisa
+\<div align="center">
 
-IMPORTANT:
-Do not create a basic developer README. I want a visually impressive, highly polished developer dashboard that looks like a professional software engineer portfolio.
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Developer&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Reality&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=Developer\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Building%20Ideas%20Into%20Reality\&descAlignY=60\&descSize=18)" width="100%" />
 
-### DESIGN DIRECTION
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Backend+Developer+%F0%9F%92%BB;C%23+%7C+.NET+Developer;Building+Modern+Applications;Always+Learning+%26+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Backend+Developer+%F0%9F%92%BB;C%23+%7C+.NET+Developer;Building+Modern+Applications;Always+Learning+%26+Improving)" alt="Typing SVG" />
+\</a>
 
-Create a futuristic, premium dark dashboard inspired by high-end developer portfolios.
+\</div>
 
-Color palette:
-- Deep navy background
-- Neon cyan
-- Electric purple
-- Subtle emerald accents
-- White and muted gray typography
+---
 
-The design must be visually consistent, modern, clean and professional.
+## 👨‍💻 About Me
 
-### REQUIRED SECTIONS
+- 💻 Interested in Software Development
+- 🚀 Focused on Backend Development
+- 🌱 Constantly learning new technologies
+- 🎯 Working on real-world projects
+- 📍 Azerbaijan
 
-1. HERO SECTION
-- Large custom animated banner.
-- Professional developer title.
-- Animated typing text with different developer roles.
-- GitHub profile views.
-- Followers and repository statistics.
-- Stylish technology badges.
-- Social links.
+---
 
-2. DEVELOPER OVERVIEW
-- Professional introduction.
-- Backend development specialization.
-- Current interests and learning areas.
-- Personal development philosophy.
-- Attractive information cards.
+## ⚡ Tech Stack
 
-3. TECHNOLOGY ECOSYSTEM
-Organize technologies into visual categories:
-- Programming Languages
-- Backend Development
-- Frameworks
-- Databases
-- Frontend
-- DevOps & Tools
-- Development Environment
+**Languages**
 
-Use professional technology icons, not plain text lists.
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cs,cpp,js,python](https://skillicons.dev/icons?i=cs,cpp,js,python)" />
+\</p>
 
-4. BACKEND ENGINEERING
-Showcase knowledge and interests in:
-- C#
-- ASP.NET Core
-- RESTful APIs
-- Entity Framework Core
-- LINQ
-- PostgreSQL
-- SQL Server
-- JWT Authentication
-- ASP.NET Core Identity
-- Dependency Injection
-- Repository Pattern
-- Clean Architecture
-- Docker
+**Backend & Database**
 
-5. FEATURED PROJECTS
-Create visually attractive project cards for:
+\<p>
+\<img src="[https://skillicons.dev/icons?i=dotnet,nodejs,postgres,sqlite,mysql](https://skillicons.dev/icons?i=dotnet,nodejs,postgres,sqlite,mysql)" />
+\</p>
 
-USTATAP:
-A service marketplace connecting customers and professional service providers.
-Features include customer/master roles, service requests, offers, authentication, real-time chat, notifications and reviews.
+**Frontend**
 
-CLASSROOM MANAGEMENT:
-An application for managing classrooms, groups and teachers using C# and layered architecture.
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\</p>
 
-Include project descriptions, technology badges and repository links when available.
+**Tools**
 
-6. GITHUB ANALYTICS DASHBOARD
-Include:
-- GitHub Stats
-- Top Languages
-- Contribution Streak
-- Contribution Activity Graph
-- GitHub Profile Trophies
-- Repository statistics
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,docker,visualstudio,vscode](https://skillicons.dev/icons?i=git,github,docker,visualstudio,vscode)" /> \</p>
 
-Use matching dark themes and consistent colors.
+---
 
-7. DEVELOPER ROADMAP
-Create an attractive learning roadmap with completed and upcoming topics.
-Do not claim skills or achievements that are not confirmed.
+## 📊 GitHub Statistics
 
-8. CONTRIBUTION SNAKE
-Add an animated GitHub contribution snake section.
-Explain separately how to configure GitHub Actions to generate the animation.
+\<div align="center">
 
-9. CONTACT & SOCIAL LINKS
-Create professional social badges for GitHub, LinkedIn and email.
-Only use links and addresses that are provided.
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=faridisa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=faridisa\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
 
-10. PREMIUM FOOTER
-Create an animated footer with a short developer slogan.
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-### STRICT TECHNICAL REQUIREMENTS
+\<br/>
 
-- Output a complete, ready-to-use README.md.
-- Use valid GitHub Flavored Markdown.
-- Use raw HTML only where GitHub supports it.
-- Never escape HTML tags.
-- Never wrap image URLs in Markdown links inside HTML src attributes.
-- Every img src must contain a direct valid URL.
-- Do not use JSX, React, CSS files or JavaScript.
-- Do not use unsupported GitHub HTML elements.
-- Do not create broken or fabricated URLs.
-- Do not use fake statistics, fake experience or fake achievements.
-- All images and animations must use reliable external services.
-- Use consistent image widths and alignment.
-- Ensure the README renders correctly on desktop and mobile.
-- Avoid unnecessary empty sections and excessive badges.
-- Do not repeat the same information in multiple sections.
+\<img width="70%" src="[https://streak-stats.demolab.com?user=faridisa&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=faridisa\&theme=tokyonight\&hide_border=true)" />
 
-### OUTPUT FORMAT
+\</div>
 
-First provide the complete README.md in one single Markdown code block.
+---
 
-Do not split it into multiple pieces.
+## 📈 Contribution Graph
 
-After the code, provide:
-1. External services used.
-2. Any links I need to replace.
-3. GitHub Actions configuration required for animations.
-4. Instructions for publishing the README.
+\<div align="center">
 
-The final result must look like a premium software engineer portfolio, not a beginner GitHub profile.
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=faridisa&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=faridisa\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 Code. Learn. Build. Repeat.
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=100\&section=footer)" width="100%" />
+
+\</div>
