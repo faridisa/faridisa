@@ -1,115 +1,146 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080D1B,50:111B35,100:201A42&text=FARID%20SALIYEV&fontSize=55&fontColor=66E3FF&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20ENGINEERING&descSize=16&descColor=B7C4D8&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&height=230\&color=0:080D1B,50:111B35,100:201A42\&text=FARID%20SALIYEV\&fontSize=55\&fontColor=66E3FF\&fontAlignY=42\&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20ENGINEERING\&descSize=16\&descColor=B7C4D8\&descAlignY=65)" />
+<!-- ANIMATED HEADER -->
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=HELLO%2C+WORLD!;I'M+FARID+SALIYEV;BACKEND+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE" alt="Typing SVG" />
 
-\<img src="[https://img.shields.io/badge/●\_BACKEND_DEVELOPMENT-101F30?style=for-the-badge&labelColor=101F30&color=087F70](https://img.shields.io/badge/●_BACKEND_DEVELOPMENT-101F30?style=for-the-badge\&labelColor=101F30\&color=087F70)"/>
-\<img src="[https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/C%23-13-68217A?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-13-68217A?style=for-the-badge\&logo=csharp\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Docker-Tools-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Tools-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A56,100:00E5FF&height=180&section=header&text=FARID%20SALIYEV&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BACKEND%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
-\<br/>\<br/>
+</div>
 
-\<a href="[https://github.com/faridisa](https://github.com/faridisa)">
-\<img src="[https://img.shields.io/badge/GITHUB-10102B?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GITHUB-10102B?style=for-the-badge\&logo=github\&logoColor=00E5FF)"/>
-\</a>
-\<a href="[https://github.com/faridisa?tab=repositories](https://github.com/faridisa?tab=repositories)">
-\<img src="[https://img.shields.io/badge/PROJECTS-512BD4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECTS-512BD4?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<img src="[https://komarev.com/ghpvc/?username=faridisa&style=for-the-badge&color=087F70&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=faridisa\&style=for-the-badge\&color=087F70\&label=PROFILE+VIEWS)"/>
+## `> WHO_AM_I`
 
-\</div>
+```yaml
+name: Farid Saliyev
+role: Backend Developer
+location: Azerbaijan
+focus: Backend Development
+currently_learning: ASP.NET Core & Software Architecture
+interests:
+  - Building REST APIs
+  - Database Design
+  - Clean Architecture
+  - Problem Solving
+motto: "Code. Learn. Build. Repeat."
+```
 
-\<br/>
+I'm a passionate Backend Developer focused on building reliable, scalable and maintainable applications.
 
-\<div align="center">
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00D9C0&center=true&vCenter=true&width=700&lines=ASP.NET+Core+Developer;Building+RESTful+APIs;Database+Design+%26+Management;Learning+Clean+Architecture;Code.+Build.+Improve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&pause=1200\&color=00D9C0\&center=true\&vCenter=true\&width=700\&lines=ASP.NET+Core+Developer;Building+RESTful+APIs;Database+Design+%26+Management;Learning+Clean+Architecture;Code.+Build.+Improve)." />
-
-\</div>
+I enjoy learning new technologies, solving problems and turning ideas into real-world software.
 
 ---
 
-\<div align="center">
+## `> TECH_STACK`
 
-\<table>
-\<tr>
-\<td align="center" width="20%">
-\<img src="[https://img.shields.io/badge/01-0D1428?style=flat-square](https://img.shields.io/badge/01-0D1428?style=flat-square)"/>
-\<br/>\<b>BACKEND\</b>
-\<br/>ASP.NET Core
-\</td>
-\<td align="center" width="20%">
-\<img src="[https://img.shields.io/badge/02-0D1428?style=flat-square](https://img.shields.io/badge/02-0D1428?style=flat-square)"/>
-\<br/>\<b>DATABASE\</b>
-\<br/>PostgreSQL / SQL
-\</td>
-\<td align="center" width="20%">
-\<img src="[https://img.shields.io/badge/03-0D1428?style=flat-square](https://img.shields.io/badge/03-0D1428?style=flat-square)"/>
-\<br/>\<b>ORM\</b>
-\<br/>Entity Framework
-\</td>
-\<td align="center" width="20%">
-\<img src="[https://img.shields.io/badge/04-0D1428?style=flat-square](https://img.shields.io/badge/04-0D1428?style=flat-square)"/>
-\<br/>\<b>SECURITY\</b>
-\<br/>JWT / Identity
-\</td>
-\<td align="center" width="20%">
-\<img src="[https://img.shields.io/badge/05-0D1428?style=flat-square](https://img.shields.io/badge/05-0D1428?style=flat-square)"/>
-\<br/>\<b>TOOLS\</b>
-\<br/>Git / Docker
-\</td>
-\</tr>
-\</table>
+<div align="center">
 
-\</div>
+### Languages & Backend
 
-## `01 — TECHNOLOGY STACK`
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js&theme=dark" />
 
-\<div align="center">
+### Database & Tools
 
-\<img src="[https://skillicons.dev/icons?i=cs,dotnet,cpp,js,html,css](https://skillicons.dev/icons?i=cs,dotnet,cpp,js,html,css)" />
+<img src="https://skillicons.dev/icons?i=postgres,sqlserver,docker,git,github,vscode&theme=dark" />
 
-\<br/>\<br/>
-
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,vscode,visualstudio](https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,vscode,visualstudio)" />
-
-\</div>
-
-## `02 — FEATURED PROJECTS`
-
-\<table> \<tr> \<td width="50%"> \<h3>🚀 UstaTap\</h3> \<p>Master and customer service marketplace with a backend API architecture.\</p> \<img src="[https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/EF_Core-512BD4?style=flat-square](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square)"/> \</td> \<td width="50%"> \<h3>🏫 Classroom Management\</h3> \<p>A management application for rooms, groups and teachers.\</p> \<img src="[https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-68217A?style=flat-square\&logo=csharp\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Repository_Pattern-087F70?style=flat-square](https://img.shields.io/badge/Repository_Pattern-087F70?style=flat-square)"/> \<br/> \<a href="[https://github.com/faridisa/ClassroomManagement](https://github.com/faridisa/ClassroomManagement)">View Repository →\</a> \</td> \</tr> \</table>
-
-## `03 — GITHUB ANALYTICS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=faridisa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9C0&icon_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=faridisa\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9C0\&icon_color=8B5CF6)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9C0](https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9C0)"/>
-
-\<br/>
-
-\<img width="80%" src="[https://streak-stats.demolab.com?user=faridisa&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9C0&fire=8B5CF6](https://streak-stats.demolab.com?user=faridisa\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9C0\&fire=8B5CF6)"/>
-
-\</div>
-
-## `04 — CONTRIBUTION GRAPH`
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0D1117&color=00D9C0&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=faridisa\&bg_color=0D1117\&color=00D9C0\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)"/>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## `> WHAT_I_DO`
 
-### BUILDING THE FUTURE, ONE LINE AT A TIME.
+| Area | Technologies |
+|---|---|
+| Backend Development | C#, ASP.NET Core |
+| API Development | REST API, Swagger |
+| ORM | Entity Framework Core |
+| Database | SQL Server, PostgreSQL |
+| Authentication | JWT, ASP.NET Identity |
+| Architecture | OOP, Clean Architecture |
+| Tools | Git, GitHub, Docker |
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:111B35,100:201A42&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:111B35,100:201A42\&height=110\&section=footer)"/>
+---
 
-\</div>
+## `> FEATURED_PROJECTS`
+
+### 01. UstaTap
+
+**Service Marketplace Platform**
+
+A platform connecting customers with professional service providers.
+
+- ASP.NET Core Web API
+- Entity Framework Core
+- PostgreSQL
+- JWT Authentication
+- Role-based Authorization
+
+### 02. Classroom Management
+
+**Classroom Management System**
+
+A management application for handling classrooms, groups and educational data.
+
+- C#
+- ASP.NET Core
+- SQL Server
+- Entity Framework Core
+
+---
+
+## `> GITHUB_STATISTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=faridisa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=7B61FF&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=faridisa&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=7B61FF&currStreakLabel=00E5FF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" />
+
+</div>
+
+---
+
+## `> CONTRIBUTION_ACTIVITY`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/faridisa/faridisa/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+
+</div>
+
+---
+
+## `> CONNECT_WITH_ME`
+
+<div align="center">
+
+<a href="https://github.com/faridisa">
+<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00E5FF" />
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-050816?style=for-the-badge&logo=gmail&logoColor=00E5FF" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=faridisa&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `> SYSTEM_STATUS: ALWAYS_LEARNING`
+
+**"Great software is built one line at a time."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:102A56,100:050816&height=110&section=footer" width="100%" />
+
+</div>
