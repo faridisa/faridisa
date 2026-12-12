@@ -90,21 +90,7 @@ C# · SQL Server · Entity Framework Core
 
 ---
 
-## Contribution Graph
-
-<h2 align="center">Contribution Activity</h2>
-
-<div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true"
-    alt="GitHub Contribution Activity"
-    width="100%"
-  />
-</div>
-
-**Thanks for visiting my profile!**
-
-*Keep learning. Keep building.*
+*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=100&section=footer" width="100%" />
 
