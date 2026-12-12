@@ -90,7 +90,21 @@ C# · SQL Server · Entity Framework Core
 
 ---
 
-*
+
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=faridisa&style=flat-square&color=1f6feb&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+*Keep learning. Keep building.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=100&section=footer" width="100%" />
 
