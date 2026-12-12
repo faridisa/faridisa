@@ -93,18 +93,12 @@ C# · SQL Server · Entity Framework Core
 ## Contribution Graph
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" />
-
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=faridisa&style=flat-square&color=1f6feb&label=PROFILE+VIEWS" />
-
-<br/><br/>
 
 **Thanks for visiting my profile!**
 
