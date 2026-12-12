@@ -1,118 +1,115 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090f,50:101b35,100:25205a&height=220&section=header&text=FARID&fontSize=75&fontColor=00E5FF&animation=fadeIn&fontAlignY=40&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=15&descColor=ffffff&descAlignY=65" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080D1B,50:111B35,100:201A42&text=FARID%20SALIYEV&fontSize=55&fontColor=66E3FF&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20ENGINEERING&descSize=16&descColor=B7C4D8&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&height=230\&color=0:080D1B,50:111B35,100:201A42\&text=FARID%20SALIYEV\&fontSize=55\&fontColor=66E3FF\&fontAlignY=42\&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20ENGINEERING\&descSize=16\&descColor=B7C4D8\&descAlignY=65)" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;C%23+%7C+.NET+%7C+SQL;Turning+Ideas+Into+Code;Learning+Today%2C+Building+Tomorrow" />
+\<br/>
 
-<br/>
+\<img src="[https://img.shields.io/badge/●\_BACKEND_DEVELOPMENT-101F30?style=for-the-badge&labelColor=101F30&color=087F70](https://img.shields.io/badge/●_BACKEND_DEVELOPMENT-101F30?style=for-the-badge\&labelColor=101F30\&color=087F70)"/>
+\<img src="[https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C%23-13-68217A?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-13-68217A?style=for-the-badge\&logo=csharp\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Docker-Tools-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Tools-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
 
-<img src="https://komarev.com/ghpvc/?username=faridisa&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" />
-<a href="https://github.com/faridisa?tab=followers"><img src="https://img.shields.io/github/followers/faridisa?style=for-the-badge&color=7c3aed&label=FOLLOWERS" /></a>
-<a href="https://github.com/faridisa"><img src="https://img.shields.io/github/stars/faridisa?style=for-the-badge&color=0891b2&label=STARS" /></a>
+\<br/>\<br/>
 
-</div>
+\<a href="[https://github.com/faridisa](https://github.com/faridisa)">
+\<img src="[https://img.shields.io/badge/GITHUB-10102B?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GITHUB-10102B?style=for-the-badge\&logo=github\&logoColor=00E5FF)"/>
+\</a>
+\<a href="[https://github.com/faridisa?tab=repositories](https://github.com/faridisa?tab=repositories)">
+\<img src="[https://img.shields.io/badge/PROJECTS-512BD4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECTS-512BD4?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<img src="[https://komarev.com/ghpvc/?username=faridisa&style=for-the-badge&color=087F70&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=faridisa\&style=for-the-badge\&color=087F70\&label=PROFILE+VIEWS)"/>
 
----
+\</div>
 
-## `01 / ABOUT ME`
+\<br/>
 
-```yaml
-Name: Farid
-Role: Backend Developer
-Location: Azerbaijan
-Primary_Language: C#
-Main_Framework: ASP.NET Core
-Focus:
-  - Backend Development
-  - RESTful APIs
-  - Database Design
-  - Software Architecture
-Mindset: Learn. Build. Improve.
-```
+\<div align="center">
 
----
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00D9C0&center=true&vCenter=true&width=700&lines=ASP.NET+Core+Developer;Building+RESTful+APIs;Database+Design+%26+Management;Learning+Clean+Architecture;Code.+Build.+Improve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&pause=1200\&color=00D9C0\&center=true\&vCenter=true\&width=700\&lines=ASP.NET+Core+Developer;Building+RESTful+APIs;Database+Design+%26+Management;Learning+Clean+Architecture;Code.+Build.+Improve)." />
 
-## `02 / TECHNICAL ARSENAL`
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=cs,cpp,js,python&theme=dark" />
-
-**BACKEND DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs&theme=dark" />
-
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,visualstudio,vscode&theme=dark" />
-
-</div>
+\</div>
 
 ---
 
-## `03 / GITHUB ANALYTICS`
+\<div align="center">
 
-<div align="center">
+\<table>
+\<tr>
+\<td align="center" width="20%">
+\<img src="[https://img.shields.io/badge/01-0D1428?style=flat-square](https://img.shields.io/badge/01-0D1428?style=flat-square)"/>
+\<br/>\<b>BACKEND\</b>
+\<br/>ASP.NET Core
+\</td>
+\<td align="center" width="20%">
+\<img src="[https://img.shields.io/badge/02-0D1428?style=flat-square](https://img.shields.io/badge/02-0D1428?style=flat-square)"/>
+\<br/>\<b>DATABASE\</b>
+\<br/>PostgreSQL / SQL
+\</td>
+\<td align="center" width="20%">
+\<img src="[https://img.shields.io/badge/03-0D1428?style=flat-square](https://img.shields.io/badge/03-0D1428?style=flat-square)"/>
+\<br/>\<b>ORM\</b>
+\<br/>Entity Framework
+\</td>
+\<td align="center" width="20%">
+\<img src="[https://img.shields.io/badge/04-0D1428?style=flat-square](https://img.shields.io/badge/04-0D1428?style=flat-square)"/>
+\<br/>\<b>SECURITY\</b>
+\<br/>JWT / Identity
+\</td>
+\<td align="center" width="20%">
+\<img src="[https://img.shields.io/badge/05-0D1428?style=flat-square](https://img.shields.io/badge/05-0D1428?style=flat-square)"/>
+\<br/>\<b>TOOLS\</b>
+\<br/>Git / Docker
+\</td>
+\</tr>
+\</table>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=faridisa&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED&text_color=C9D1D9&rank_icon=github" />
+\</div>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa&layout=donut&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" />
+## `01 — TECHNOLOGY STACK`
 
-<br/>
+\<div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=faridisa&theme=transparent&hide_border=true&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF" />
+\<img src="[https://skillicons.dev/icons?i=cs,dotnet,cpp,js,html,css](https://skillicons.dev/icons?i=cs,dotnet,cpp,js,html,css)" />
 
-</div>
+\<br/>\<br/>
+
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,vscode,visualstudio](https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,vscode,visualstudio)" />
+
+\</div>
+
+## `02 — FEATURED PROJECTS`
+
+\<table> \<tr> \<td width="50%"> \<h3>🚀 UstaTap\</h3> \<p>Master and customer service marketplace with a backend API architecture.\</p> \<img src="[https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/EF_Core-512BD4?style=flat-square](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square)"/> \</td> \<td width="50%"> \<h3>🏫 Classroom Management\</h3> \<p>A management application for rooms, groups and teachers.\</p> \<img src="[https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-68217A?style=flat-square\&logo=csharp\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Repository_Pattern-087F70?style=flat-square](https://img.shields.io/badge/Repository_Pattern-087F70?style=flat-square)"/> \<br/> \<a href="[https://github.com/faridisa/ClassroomManagement](https://github.com/faridisa/ClassroomManagement)">View Repository →\</a> \</td> \</tr> \</table>
+
+## `03 — GITHUB ANALYTICS`
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=faridisa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9C0&icon_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=faridisa\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9C0\&icon_color=8B5CF6)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9C0](https://github-readme-stats.vercel.app/api/top-langs/?username=faridisa\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9C0)"/>
+
+\<br/>
+
+\<img width="80%" src="[https://streak-stats.demolab.com?user=faridisa&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9C0&fire=8B5CF6](https://streak-stats.demolab.com?user=faridisa\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9C0\&fire=8B5CF6)"/>
+
+\</div>
+
+## `04 — CONTRIBUTION GRAPH`
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0D1117&color=00D9C0&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=faridisa\&bg_color=0D1117\&color=00D9C0\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)"/>
+
+\</div>
 
 ---
 
-## `04 / CONTRIBUTION ACTIVITY`
+\<div align="center">
 
-<div align="center">
+### BUILDING THE FUTURE, ONE LINE AT A TIME.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=faridisa&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:111B35,100:201A42&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080D1B,50:111B35,100:201A42\&height=110\&section=footer)"/>
 
-</div>
-
----
-
-## `05 / CURRENT FOCUS`
-
-<div align="center">
-
-| Area | Focus |
-|:---|:---|
-| Backend | ASP.NET Core Web API |
-| Database | PostgreSQL / SQL |
-| ORM | Entity Framework Core |
-| Security | JWT Authentication |
-| Architecture | Clean Architecture |
-| Tools | Docker / Git |
-
-</div>
-
----
-
-<div align="center">
-
-### `THINK. CODE. CREATE.`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=450&lines=Consistency+beats+motivation.;Every+line+of+code+is+progress." />
-
-<a href="https://github.com/faridisa">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" />
-</a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:101b35,100:25205a&height=110&section=footer" />
-
-</div>
+\</div>
